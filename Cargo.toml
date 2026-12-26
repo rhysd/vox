@@ -1,0 +1,12 @@
+[package]
+name = "vox-emu"
+version = "0.0.0"
+edition = "2024"
+description = ""
+license = "MIT"
+
+[[bin]]
+name = "vox"
+path = "src/main.rs"
+
+[dependencies]
